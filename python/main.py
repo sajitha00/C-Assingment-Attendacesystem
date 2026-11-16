@@ -5,6 +5,8 @@ import os
 from datetime import datetime
 import pyttsx3
 
+import utils.transport
+import utils.session
 # Set the absolute path to the Training_images directory
 training_images_path = r'Training_images'
 
